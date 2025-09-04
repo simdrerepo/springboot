@@ -1,10 +1,12 @@
 package com.example.demo.utils;
 
+import com.example.demo.dtos.UserRequestDTO;
 import com.example.demo.dtos.UserResponseDTO;
 import com.example.demo.models.User;
 
 public class ValueMapper {
     
+
 
 
     public static UserResponseDTO convertToResponseDTO(User user){
@@ -19,5 +21,7 @@ public class ValueMapper {
     public static User createAndConvertToUser(UserRequestDTO request){
 
 	//warum funzt du nicht??
-	
+
+        return null;
+    }
 }
